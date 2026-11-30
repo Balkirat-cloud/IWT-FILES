@@ -1,0 +1,41 @@
+.fcontainer{
+      display: flex;
+      border: 2px solid grey;
+      height: 500px;
+      /*flex-direction: row-reverse;it change the direction of boxes*/ 
+      justify-content: /*center; move content to center or any place we want
+      justify-content: flex-end;
+      justify-content: flex-start;*/
+         align-items:    center                   /* align elements vertically center*/     
+      /*flex-wrap: wrap; jagah ghat hon te dabba chota ni hunda bss dabbe niche chale jaanda*/ 
+      
+}
+.fitem{
+    background-color: brown;
+    border: 2px solid black;
+    padding: 15px;        /* space between text and border */
+    margin: 10px;         /* space between border and border of two diff div elements */
+    width: 122px;
+    height: 122px;
+}
+.item1{
+    order: 3;
+    flex-grow: 3;/* flex grow increases width of of box   and  initial flex grow of any box is 1*/
+}
+
+.item2{
+    order: 2;
+    flex-shrink: 2;/* when we  minimise the screen  the first and  most shrinked would be where we applied flex-shrink*/
+}
+
+.item3{
+    order: 5;
+}
+/* higer the order it comes at end   OR we could say that according to thee order it comes in asending order*/
+.item4{ 
+    flex-grow: 2;
+
+}
+.item5{
+    align-self: center;
+}
