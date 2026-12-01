@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bouncing Yellow Circle</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: white;
+            overflow: hidden;
+        }
+
+        .circle {
+            width: 60px;
+            height: 60px;
+            background-color: red;
+            border: 3px solid black;
+            border-radius: 50%;
+            position: absolute;
+
+            animation: move 4s linear infinite;
+        }
+
+        @keyframes move {
+            0% {
+                left: 0;
+                top: 0;
+            }
+
+            25% {
+                left: 25%;
+                top: calc(100vh - 66px);
+            }
+
+            50% {
+                left: 50%;                                              
+                top: 0;
+            }
+
+            75% {
+                left: 75%;
+                top: calc(100vh - 66px);
+            }
+
+            100% {
+                left: calc(100% - 66px);
+                top: 0;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="circle"></div>
+
+</body>
+</html>

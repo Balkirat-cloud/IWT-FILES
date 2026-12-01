@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+         height: 200px;
+         width: 200px;
+         border: 2px solid black;
+         background-color: aqua;
+         margin : auto;
+         padding:20px;
+        }
+        .d1{
+            box-sizing: content-box;
+            overflow: auto;
+        }
+        .d2{
+            position: relative;
+            left: 100px;
+            box-sizing: border-box;
+            visibility: visible;       
+        }
+        img{
+            float: right ;
+        }
+    </style>
+</head>   
+<body>
+    <div class=" box d1">box 1
+    </div>
+     <div class="box d2"> box 2</div>
+     
+     
+
+</body>
+</html>

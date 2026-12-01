@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*element selector*/
+     /* div{
+      background-color: brown;
+     } */
+      /* class selector */
+     .brown{
+        background-color: brown;
+     }
+     /* id selector */
+     #green{
+        background-color: green;
+     }
+     /* child selector      it only apply when p is directly child of p not any other tag as intermediate between them */
+     div > p{
+        color: blue;
+        background-color: aqua;
+     }
+     /* decendent selector  in it if p is child of div  no matter if article is in between intermidiate it applies */
+      div  p{
+        color:  orange;
+        background-color: blueviolet;
+     }
+     /* universal selector  */
+     *{
+        margin: 0;
+        padding: 0;
+     }
+     /* pseudo selectors  */
+     a:visited{
+        color: green
+    }
+    a:link{
+        color: yellow;
+    }
+    a:active{
+        background-color: red;
+    }
+    a:hover{
+        background-color: blueviolet;
+    }
+    p:first-child{
+        background-color: aqua;/*turn color when p is first child*/ 
+    }
+    </style>
+</head>
+<body>
+    <div class="brown">
+        i am a div
+    </div>
+    <div id="green"> i am second div</div>
+    <div> i am third div 
+        <p>this is paragraph in div</p>
+    </div>
+    <div> i am fourth div 
+       <article><p>this is paragraph in article in div</p></article> 
+    </div>
+    <a href="https://www.google.com" >go to google</a>
+    <a href="https://www.facebook.com" >go to facebook</a>
+    
+</body>
+</html>
